@@ -1,5 +1,5 @@
 # 💫 About Me:
-Rulzz OfficiaL adalah marketplace hosting digital di Indonesia yang sudah beroperasi sejak tahun 2022.<br>Di kelola oleh Khoirul Anam, Pati Jawa Tengah.
+Rulzz OfficiaL adalah marketplace hosting digital di Indonesia yang sudah beroperasi sejak tahun 2022.🚀<br>Di kelola oleh Khoirul Anam, Pati Jawa Tengah.✨
 
 
 ## 🌐 Socials:
@@ -11,9 +11,6 @@ Rulzz OfficiaL adalah marketplace hosting digital di Indonesia yang sudah berope
 ![](https://github-readme-stats.shion.dev/api?username=rulzzofficial&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=rulzzofficial&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=rulzzofficial&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 ---
 [![](https://komarev.com/ghpvc/?username=rulzzofficial&icon=0&color=0)](https://visitcount.itsvg.in)
